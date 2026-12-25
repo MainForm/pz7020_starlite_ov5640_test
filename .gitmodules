@@ -1,0 +1,3 @@
+[submodule "sources/meta-pz7020"]
+	path = sources/meta-pz7020
+	url = https://github.com/MainForm/meta-pz7020-ov5640-mipi.git
