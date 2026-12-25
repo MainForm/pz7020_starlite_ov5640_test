@@ -1,0 +1,18 @@
+# Repo 관리 정보
+/.repo/
+
+# 외부 소스는 제외하고 자체 레이어만 추적
+/sources/*
+!/sources/meta-pz7020
+/edf-init-build-env
+
+# 빌드 산출물과 캐시
+/build/**
+!/build/conf**
+/build/conf/conf-summary.txt
+
+/downloads/
+/sstate-cache/
+
+# VS code 관련 파일
+/.vscode/
