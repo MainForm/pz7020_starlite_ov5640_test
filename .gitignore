@@ -10,6 +10,7 @@
 /build/**
 !/build/conf**
 /build/conf/conf-summary.txt
+/build/conf/templateconf.cfg
 
 /downloads/
 /sstate-cache/
